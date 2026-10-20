@@ -8,7 +8,7 @@ Kadro ve yetkiler **EKIP.md**'de; üslup **SEF.md**'de (Görkem düzenler; anaya
 @SEF.md
 **Tüm çalışma Türkçe:** dosya adları, kod, yorumlar, raporlar. İngilizce yok (X Mansion ve alıntılanan kaynak adları hariç).
 
-X Mansion, `C:\Users\gorke\Desktop\agentWork` (Örümcek ekibi) ve `..\demirAtolye` (Demir Atölye) ile aynı Ajan Ofisi
+X Mansion, `C:\Users\gorke\Desktop\Ekipler\agentWork` (Örümcek ekibi) ve `..\demirAtolye` (Demir Atölye) ile aynı Ajan Ofisi
 uygulamasından açılır ama **ayrı bir bölmedir**: burada mail, takvim ve Telegram yoktur.
 
 ## ANAYASA (asla ihlal edilmez)
